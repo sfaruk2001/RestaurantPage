@@ -1,1 +1,1 @@
-console.log("Testing the webpack dev server!");
+console.log("Testing dev server!");
