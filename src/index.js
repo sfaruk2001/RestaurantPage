@@ -1,1 +1,5 @@
-console.log("Testing dev server!");
+import "./index.css"
+import { homePage } from "./home.js";
+
+//initial homepage load
+homePage();

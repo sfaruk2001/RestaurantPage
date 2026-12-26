@@ -1,0 +1,48 @@
+
+#content {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+}
+
+.description-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: brown;
+    color: white;
+    border: 1px solid green;
+    padding: 30px;
+    text-align: center;
+}
+
+.caption-title {
+    font-size: 2.5rem;
+    margin-top: 80px;
+    
+}
+
+.flavor-text {
+    font-size: 1.5rem;
+    margin-top: 50px;
+}
+
+.res-button {
+    margin-top: 50px;
+    width: 120px;
+    height: 50px;
+    color: brown;
+    border: 1px solid black;
+}
+
+.res-button:hover {
+    background-color: brown;
+    color: white;
+    border: 1px solid white;
+}
+
+.res-cover {
+    background-image: url(./Img/CoverPhoto.jpg);
+    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center;
+}
