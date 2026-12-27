@@ -1,9 +1,10 @@
 import './home.css'
 
 export function homePage() {
-    console.log("load the content");
 
     let contentContainer = document.querySelector('#content');
+    let homePageContainer = document.createElement('div');
+    homePageContainer.classList.add('homePage');
 
     let descContainer = document.createElement('div');
     descContainer.classList.add('description-container');
@@ -26,6 +27,9 @@ export function homePage() {
     descContainer.appendChild(captionTitle);
     descContainer.appendChild(flavorText);
     descContainer.appendChild(restButton);
-    contentContainer.appendChild(descContainer);
-    contentContainer.appendChild(restImgCover);
+
+    homePageContainer.appendChild(descContainer);
+    homePageContainer.appendChild(restImgCover);
+
+    contentContainer.appendChild(homePageContainer);
 }

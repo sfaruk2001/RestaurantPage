@@ -1,0 +1,49 @@
+
+.menuPage {
+    height: 100%;
+    width: 100%;
+    background-color: brown;
+    padding: 20px;
+    display: grid;
+    grid-template-rows: .5fr 3fr 3fr 3fr;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.appContainer {
+    border: solid 1px white;
+}
+
+.appTitle {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.appItems {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border: solid 1px purple;
+    gap: 10px;
+}
+
+.item {
+    display: flex;
+    gap: 5px;
+    border: 1px solid white;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+img {
+    height: 200px;
+    width: 200px;
+}
+
