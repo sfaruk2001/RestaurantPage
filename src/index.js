@@ -1,6 +1,7 @@
 import "./index.css";
 import { homePage } from "./home.js";
 import { menuPage } from "./menu.js";
+import { contactPage } from "./contact.js";
 
 
 //initial homepage load
@@ -23,4 +24,9 @@ homeTab.addEventListener('click', ()=> {
 menuTab.addEventListener('click', ()=> {
     clearContent();
     menuPage();
+});
+
+contactTab.addEventListener('click', () => {
+    clearContent();
+    contactPage();
 });
