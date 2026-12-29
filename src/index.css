@@ -1,7 +1,20 @@
+
+/*
+  We don't use this font in the website. Just practicing importing a font while using webpack.
+  Next time I try to build a site avoid using font-family on a * selector b/c it targets every elm and will mess up inheritance 
+  unless you directly add the styles to a particular element. Its better to do it on a an elm like body.
+*/
+@font-face {
+    font-family: Explora;
+    src: url('./Fonts/Explora/Explora-Regular.ttf');
+}
+
 * {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
+    font-family: 'Times New Roman', Tahoma, Geneva, Verdana, sans-serif;
+    /*font-family: Explora, sans-serif */
 }
 
 body {
@@ -17,7 +30,6 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid red;
     padding: 20px;
 }
 

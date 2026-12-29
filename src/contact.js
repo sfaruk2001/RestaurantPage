@@ -16,13 +16,16 @@ export function contactPage() {
 
     let contactEmail = document.createElement('div');
     contactEmail.classList.add('cEmail');
-    contactEmail.textContent = 'jiro123@gmail.com';
+    contactEmail.textContent = 'Email: jiro123@gmail.com';
 
     //Contact Form
     let contactForm = document.createElement('form');
     contactForm.classList.add('cForm');
     contactForm.setAttribute("action", "#");
     contactForm.setAttribute("method", "post");
+    contactForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+    });
 
     //Name input
     let nameDiv = document.createElement('div');
@@ -101,7 +104,7 @@ export function contactPage() {
     submit.type = 'submit';
     submit.classList.add('subInfo');
     submit.value = 'Submit';
-    
+   
 
     contactForm.appendChild(nameDiv);
     contactForm.appendChild(phoneDiv);

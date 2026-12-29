@@ -42,7 +42,7 @@ export function menuPage() {
     let appOneName = document.createElement('div');
     appOneName.textContent = 'Edamame';
     let appOneDesc = document.createElement('div');
-    appOneDesc.textContent = 'a dish of young green soybeans';
+    appOneDesc.textContent = 'A dish of young green soybeans';
     let appOnePrice = document.createElement('div');
     appOnePrice.textContent = '$7.00';
 
@@ -62,7 +62,7 @@ export function menuPage() {
     let appTwoName = document.createElement('div');
     appTwoName.textContent = 'Karaage';
     let appTwoDesc = document.createElement('div');
-    appTwoDesc.textContent = 'a dish of fried chicken';
+    appTwoDesc.textContent = 'A dish of fried chicken';
     let appTwoPrice = document.createElement('div');
     appTwoPrice.textContent = '$9.50';
 
@@ -82,7 +82,7 @@ export function menuPage() {
     let appThreeName = document.createElement('div');
     appThreeName.textContent = 'Gyoza';
     let appThreeDesc = document.createElement('div');
-    appThreeDesc.textContent = 'steamed chicken dumplings';
+    appThreeDesc.textContent = 'Steamed chicken dumplings';
     let appThreePrice = document.createElement('div');
     appThreePrice.textContent = '$10.50';
 
