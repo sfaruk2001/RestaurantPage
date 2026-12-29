@@ -1,0 +1,207 @@
+/*!***************************!*\
+  !*** css ./src/index.css ***!
+  \***************************/
+
+/*
+  We don't use this font in the website. Just practicing importing a font while using webpack.
+  Next time I try to build a site avoid using font-family on a * selector b/c it targets every elm and will mess up inheritance 
+  unless you directly add the styles to a particular element. Its better to do it on a an elm like body.
+*/
+@font-face {
+    font-family: Explora;
+    src: url(32a366a35a0678fc34c3.ttf);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Tahoma, Geneva, Verdana, sans-serif;
+    /*font-family: Explora, sans-serif */
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 10fr;
+}
+
+header {
+    color: brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    padding: 0;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+
+
+/*!**************************!*\
+  !*** css ./src/home.css ***!
+  \**************************/
+
+.homePage {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+}
+
+.description-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: brown;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.caption-title {
+    font-size: 2.5rem;
+    margin-top: 80px;
+    
+}
+
+.flavor-text {
+    font-size: 1.5rem;
+    margin-top: 50px;
+}
+
+.res-button {
+    margin-top: 50px;
+    width: 120px;
+    height: 50px;
+    color: brown;
+    border: 1px solid white;
+}
+
+.res-button:hover {
+    background-color: brown;
+    color: white;
+    border: 1px solid white;
+}
+
+.res-cover {
+    background-image: url(b38ab43dbafcdb02abc4.jpg);
+    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center;
+}
+/*!**************************!*\
+  !*** css ./src/menu.css ***!
+  \**************************/
+
+.menuPage {
+    height: 100%;
+    width: 100%;
+    background-color: brown;
+    padding: 20px;
+    display: grid;
+    grid-template-rows: .5fr 3fr 3fr 3fr;
+    color: white;
+    gap: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.appTitle, .mainTitle, .desTitle {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.appItems, .mainItems, .desItems {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border: solid 1px purple;
+    gap: 10px;
+}
+
+.item {
+    display: flex;
+    gap: 5px;
+    border: 1px solid white;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+img {
+    height: 200px;
+    width: 200px;
+}
+
+
+/*!*****************************!*\
+  !*** css ./src/contact.css ***!
+  \*****************************/
+
+.contContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: brown;
+    height: 100%;
+    color: white;
+    padding: 20px;
+}
+
+.cTitle {
+    font-size: 3rem; 
+}
+
+
+.cForm {
+    background-color: white;
+    color: brown;
+    margin-top: 20px;
+    height: 500px;
+    width: 500px;
+    border: 1px solid black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.formDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.subInfo {
+    height: 40px;
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid brown 1px;
+    background-color: brown;
+    color: white;
+    border-radius: 10px;
+}
+
+
