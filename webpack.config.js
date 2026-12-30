@@ -1,3 +1,8 @@
+/** We do not need this file since we split our config file into 2 parts for production and development mode.
+ *  We also have a common webpack file that contains the info that both prod and dev files share. We used webpack-merge
+ 
+
+
 import path from "node:path";
 
 export default {
@@ -22,3 +27,4 @@ export default {
         ],
     },
 }
+*/
